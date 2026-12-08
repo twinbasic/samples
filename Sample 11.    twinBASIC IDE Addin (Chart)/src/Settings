@@ -1,7 +1,7 @@
 {
 	"configuration.inherits": "Defaults",
 	"project.appTitle": "WaynesWorldCPUMonitorTest1",
-	"project.buildPath": "${IdePath}\\addins\\${Architecture}\\${ProjectName}.${FileExtension}",
+	"project.buildPath": "${AppData}\\twinbasic\\addins\\${Architecture}\\${ProjectName}.${FileExtension}",
 	"project.buildType": "Standard DLL",
 	"project.description": "WaynesWorldCPUMonitorTest1",
 	"project.exportPathIsV2": true,
